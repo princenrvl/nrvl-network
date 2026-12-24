@@ -103,6 +103,8 @@ Found a vulnerability? Please [report it privately](SECURITY.md).
 
 ## Architecture
 
+![System architecture: the Mac app probes the local network, reads SNMP, UniFi and OpenWrt devices, keeps data and secrets on the Mac, and can change settings only on an OpenWrt router](docs/system-architecture.png)
+
 Seven Swift package targets with compiler-enforced layering. One third-party dependency ([GRDB](https://github.com/groue/GRDB.swift) for SQLite).
 
 ```mermaid
